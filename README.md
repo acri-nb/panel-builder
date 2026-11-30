@@ -18,22 +18,3 @@ Open **Laboratory Panels** and choose **Create panel** to enter panel details, g
 
 Use **Modify** to propose edits to a laboratory panel and **Review changes** to approve or reject a request. Approval creates a new version. Open a panel and select **View versions** to inspect the genes, STRs, and panel details saved in an earlier version.
 
-## How update tracking works for copied panels
-
-When you copy an external panel, PanelBuilder saves a snapshot of the full source panel. It uses that snapshot to detect changes in later source versions, even if you copied only some of the genes or STRs.
-
-### 1. Refresh the external catalogue
-
-Open **Pending Updates** to check one source or choose **Run all updates**. Review the proposed catalogue changes and approve or reject them. Approved catalogue changes become available for comparison with the source snapshot saved for your laboratory copy.
-
-### 2. Check your laboratory copy
-
-Open **Laboratory Panels**, find the copied panel, and choose **Check updates**. If updates are available, choose **View updates** to see differences in source metadata, genes, and STRs, along with the proposed changes to your laboratory panel.
-
-### 3. Select and review changes
-
-Choose the gene or STR additions, removals, or edits you want to apply. For example, you can select a newly added gene and keep your laboratory’s existing confidence level for another gene. Choose **Submit laboratory change request**, then open **Review changes** to approve or reject the request. Approval applies the selected changes and creates a new laboratory panel version.
-
-### 4. Save the latest source snapshot
-
-Once pending laboratory requests are resolved, return to the report and choose **Mark source updates as reviewed**. PanelBuilder saves the current source snapshot for the next comparison. Differences you skipped stay out of future reports unless the source changes again. If you want to skip every proposed change, you can mark the report as reviewed directly.
